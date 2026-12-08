@@ -516,6 +516,16 @@ export const footer = {
     { label: 'The Pharmacy Hub', href: 'https://pharmacyhub.com/' },
   ],
   showCertificationBadge: false,
+  // LegitScript certification seal (code supplied by LegitScript). Shown at its native 73x79 size;
+  // LegitScript advises against scaling it with CSS.
+  legitScriptSeal: {
+    href: 'https://www.legitscript.com/websites/?checker_keywords=aumhealth.io',
+    title: 'Verify LegitScript Approval for www.aumhealth.io',
+    src: 'https://static.legitscript.com/seals/52520283.png',
+    alt: 'Verify Approval for www.aumhealth.io',
+    width: 73,
+    height: 79,
+  },
   pharmacyBlurb:
     'We are partnered with multiple USA certified pharmacies to bring the best product and overall experience to our membership. Our team meets regularly with pharmacies to discuss any product shortages, shipping delays, and get updated reports on their medication testing.',
   pharmacyPartners: [], 

@@ -27,6 +27,16 @@ const Brand = styled.div`
   }
 `;
 
+const Seal = styled.a`
+  display: inline-block;
+  line-height: 0;
+
+  img {
+    display: block;
+    max-width: none;
+  }
+`;
+
 const PolicyLinks = styled.nav`
   display: flex;
   flex-wrap: wrap;
@@ -62,6 +72,22 @@ export default function Footer() {
           {footer.contact.phone && <p>{footer.contact.phone}</p>}
           {footer.contact.address && <p>{footer.contact.address}</p>}
         </Brand>
+
+        {footer.legitScriptSeal && (
+          <Seal
+            href={footer.legitScriptSeal.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={footer.legitScriptSeal.title}
+          >
+            <img
+              src={footer.legitScriptSeal.src}
+              alt={footer.legitScriptSeal.alt}
+              width={footer.legitScriptSeal.width}
+              height={footer.legitScriptSeal.height}
+            />
+          </Seal>
+        )}
 
         <PolicyLinks aria-label="Policies">
           {footer.policyLinks.map((link) => (
