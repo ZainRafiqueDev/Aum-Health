@@ -1,4 +1,5 @@
 node_modules/
 dist/
+!.env.example
 .claude/worktrees/
 config.bat
